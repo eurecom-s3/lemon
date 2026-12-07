@@ -130,3 +130,20 @@ The following additional tools can be used to enable memory analysis of Linux an
   Extended version of Volatility 3 with support for ARM64 memory analysis.
 
 These components are used together with LEMON to generate and analyze memory dumps on modern Android and Linux systems.
+
+## Cite
+
+If you use LEMON in your research, please cite the following paper:
+
+```bibtex
+@article{LEMON,
+  author = {Andrea Oliveri and Marco Cavenati and Stefano {De Rosa} and Sudharsun Lakshmi Narasimhan and Davide Balzarotti},
+  title = {LEMON: A universal eBPF-based volatile memory acquisition tool for modern android devices and hardened linux systems},
+  journal = {Forensic Science International: Digital Investigation},
+  volume = {56},
+  year = {2026},
+  issn = {2666-2817},
+  doi = {https://doi.org/10.1016/j.fsidi.2026.302045},
+  url = {https://www.sciencedirect.com/science/article/pii/S2666281726000028},
+}
+```
