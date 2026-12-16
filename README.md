@@ -1,21 +1,17 @@
+# LEMON
+
 <table>
-<thead>
-  <tr>
-    <th><h1 align=center>LEMON</h1></th>
-  </tr>
-</thead>
 <tbody>
   <tr>
-    <td><p align="center">
-<img src="./assets/logo.png" width="50%">
-<p align="center">LEMON is a Linux and Android memory dump tool that utilizes eBPF to capture the entire physical memory of a system and save it in LiME format, compatible with forensic tools such as Volatility 3.</p>
-</td>
+    <td>
+      <p align="center"><img src="./assets/logo.png" width="50%" alt="LEMON logo"></p>
+      <p align="center">LEMON is a Linux and Android memory dump tool that utilizes eBPF to capture the entire physical memory of a system and save it in LiME format, compatible with forensic tools such as Volatility 3.</p>
+    </td>
   </tr>
 </tbody>
 </table>
 
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/eurecom-s3/lemon/build.yaml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/eurecom-s3/lemon)
-
 
 LEMON is available as a precompiled static binary for x64 and ARM64, leveraging a CO-RE (Compile Once, Run Everywhere) eBPF program. This allows analysts to dump system memory without compiling anything on the target machine, checking for specific compatibility with installed libraries and kernel versions, and without requiring kernel headers. It is particularly useful in scenarios where loading kernel modules is not possible (e.g., due to Secure Boot) or when `{/proc, /dev}/kcore` is unavailable. If CO-RE is not available on the target machine a universal kernel-independent no CO-RE version of lemon can be run on it.
 
@@ -37,7 +33,9 @@ For a network dump instead use:
 ```sh
 ./lemon.MODE.ARCH -n TARGET_IP -p TARGET_PORT
 ```
+
 while on the target machine
+
 ```sh
 nc -l -p TARGET_PORT >  memory_by_net.dump
 ```
@@ -66,10 +64,13 @@ Other distributions provide equivalent packages, which at minimum allow compilin
 2. **Compile:**
 
    - Dynamic binary (MODE accepts: core, nocore (for using no CO-RE version based on kernel headers) and nocoreuni (for no CO-RE version using the universal header included in LEMON)):
+
      ```sh
      make MODE=core
      ```
+
    - Static binary:
+
      ```sh
      make MODE=core STATIC=1
      ```
@@ -99,7 +100,7 @@ Other distributions provide equivalent packages, which at minimum allow compilin
 Kernel versions in which the eBPF features relevant to LEMON were introduced:
 
 | Kernel | Feature |
-|--------|---------|
+| ---- | --------- |
 | 3.15 | `bpf()` syscall and first eBPF maps (hash) |
 | 3.19 | Array maps |
 | 4.1-4.3 | kprobe/uprobe programs |
@@ -115,7 +116,7 @@ Kernel versions in which the eBPF features relevant to LEMON were introduced:
 Android milestones:
 
 | Android | Kernel | Support |
-|---------|--------|---------|
+| ------- | ------ | ------- |
 | 9 | 4.9 | eBPF |
 | 13 | 5.15 | BTF |
 
