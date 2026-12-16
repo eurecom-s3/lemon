@@ -23,7 +23,7 @@ endif
 
 # Define lemon version string. The release build will replace the first three letters
 BRANCH := $(shell git describe --all)
-VERSION := $(shell git describe --tags)
+VERSION := $(shell git describe --tags --always)
 
 # Define compiler and flags
 CLANG := clang
