@@ -144,7 +144,7 @@ If you use LEMON in your research, please cite the following paper:
   volume = {56},
   year = {2026},
   issn = {2666-2817},
-  doi = {https://doi.org/10.1016/j.fsidi.2026.302045},
+  doi = {10.1016/j.fsidi.2026.302045},
   url = {https://www.sciencedirect.com/science/article/pii/S2666281726000028},
 }
 ```
